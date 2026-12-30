@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The few native strings; everything else is the chat page's. -->
+<resources>
+    <string name="mgs_unavailable">Chat is not available right now.</string>
+    <string name="mgs_retry">Try again</string>
+    <string name="mgs_close">Close</string>
+    <string name="mgs_not_configured">Chat is not set up in this app.</string>
+</resources>

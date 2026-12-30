@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mgs_unavailable">المحادثة غير متاحة الآن.</string>
+    <string name="mgs_retry">حاول مرة أخرى</string>
+    <string name="mgs_close">إغلاق</string>
+    <string name="mgs_not_configured">المحادثة غير مُعدة في هذا التطبيق.</string>
+</resources>

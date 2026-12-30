@@ -1,0 +1,61 @@
+# XcodeGen spec for the sample app: `xcodegen generate` in this folder creates
+# SupportSample.xcodeproj (not committed).
+name: SupportSample
+options:
+  bundleIdPrefix: ai.medgan.support
+  deploymentTarget:
+    iOS: "15.0"
+  createIntermediateGroups: true
+packages:
+  MedGANSupport:
+    path: ../..
+configFiles:
+  Debug: Config/Sample.xcconfig
+  Release: Config/Sample.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "-"
+targets:
+  SupportSample:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    dependencies:
+      - package: MedGANSupport
+        product: MedGANSupport
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: Support Sample
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        CFBundleLocalizations: [en, ar]
+        SupportWidgetBase: $(SUPPORT_WIDGET_BASE)
+        SupportAppKey: $(SUPPORT_APP_KEY)
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ai.medgan.support.sample
+  SupportSampleUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: SupportSample
+    info:
+      path: UITests/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ai.medgan.support.sample.uitests
+        TEST_TARGET_NAME: SupportSample
+schemes:
+  SupportSample:
+    build:
+      targets:
+        SupportSample: all
+        SupportSampleUITests: [test]
+    test:
+      targets: [SupportSampleUITests]

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lets the instrumented test reach the androidx.test services' TestStorage provider on
+     Android 11 and later (package visibility). Without it screenshots fail with "No content
+     provider registered for content://androidx.test.services.storage.outputfiles". -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <package android:name="androidx.test.services" />
+    </queries>
+</manifest>

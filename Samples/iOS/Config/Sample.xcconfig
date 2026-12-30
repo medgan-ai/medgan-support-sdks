@@ -1,0 +1,13 @@
+// Build configuration of the sample app. The values are empty in the repository; the app
+// then shows how to set them. Put your own in Local.xcconfig next to this file (git-ignored):
+//
+//   SUPPORT_WIDGET_BASE = https:/$()/widget.example.com
+//   SUPPORT_APP_KEY = mk_your_app_key
+//
+// Write the URL as https:/$()/... because "//" starts a comment in an xcconfig file. On the
+// command line, pass them as build settings instead:
+//   xcodebuild ... SUPPORT_WIDGET_BASE=https://widget.example.com SUPPORT_APP_KEY=mk_...
+SUPPORT_WIDGET_BASE =
+SUPPORT_APP_KEY =
+
+#include? "Local.xcconfig"

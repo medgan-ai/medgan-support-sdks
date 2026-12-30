@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager / Xcode
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+!Package.swift
+xcuserdata/
+*.xcresult
+Samples/iOS/Config/Local.xcconfig
+build/
+
+# Gradle / Android
+.gradle/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+*.apk
+*.aab
+*.keystore
+*.jks
+Samples/iOS/Sources/Info.plist
+Samples/iOS/UITests/Info.plist
+
+# React Native package
+react-native/node_modules/

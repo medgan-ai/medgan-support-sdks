@@ -1,0 +1,19 @@
+name: medgan_support
+description: The MedGAN Support chat for Flutter apps. The same chat as the website widget, in a locked-down WebView.
+version: 1.0.0
+homepage: https://support.medgan.ai
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.3.0
+  webview_flutter: ^4.10.0
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+  flutter_test:
+    sdk: flutter
